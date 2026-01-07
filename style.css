@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+:root {
+  --main-background: hsl(233, 47%, 7%);
+  --card-background: hsl(244, 37%, 16%);
+  --accent: hsl(277, 64%, 61%);
+  --main-heading-stats: hsl(0, 0%, 100%);
+  --main-paragraph: hsla(0, 0%, 100%, 0.75);
+  --stat-headings: hsla(0, 0%, 100%, 0.6);
+  --Weight-400: 400;
+  --Weight-700: 700;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--main-background);
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  background-color: var(--card-background);
+  display: flex;
+  border-radius: 0.625rem;
+  width: 80rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+}
+
+.content-header {
+  color: var(--main-heading-stats);
+  font-weight: var(--Weight-700);
+  font-family: "Inter", sans-serif;
+  font-size: 2.7rem;
+  width: 80%;
+  margin-bottom: 2rem;
+}
+
+.disc {
+  color: var(--main-paragraph);
+  font-weight: var(--Weight-400);
+  font-family: "Inter", sans-serif;
+  font-size: 1.27rem;
+  width: 80%;
+}
+
+.insights {
+  color: var(--accent);
+}
+
+.stats {
+  color: var(--main-heading-stats);
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin-top: 5rem;
+  font-weight: var(--Weight-700);
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+
+.state {
+  display: block;
+  font-size: 1rem;
+  color: var(--stat-headings);
+  margin-top: 0.5rem;
+  font-weight: var(--Weight-400);
+}
+
+.img-container {
+  width: 50%;
+  position: relative;
+}
+
+.img-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: hsl(277, 64%, 61%);
+  mix-blend-mode: multiply;
+}
+
+.header-img {
+  width: 100%;
+  border-radius: 0 0.625rem 0.625rem 0;
+  height: 100%;
+}
+
+@media (max-width: 1440px) {
+  main {
+    width: 75rem;
+  }
+}
+
+@media (max-width: 375px) {
+  main {
+    flex-direction: column;
+    border-radius: 0.625rem;
+    width: 80%;
+    margin: 2rem 0;
+  }
+
+  .content {
+    text-align: center;
+    width: 100%;
+    order: 1;
+  }
+
+  .content-header {
+    margin-top: 2rem;
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .disc {
+    font-size: 0.85rem;
+    line-height: 160%;
+  }
+
+  .stats {
+    flex-direction: column;
+    margin-top: 2.5rem;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+  }
+
+  .state {
+    font-size: 0.8rem;
+  }
+  .img-container {
+    width: 100%;
+    height: 33.3%;
+  }
+
+  .header-img {
+    border-radius: 0.625rem 0.625rem 0 0;
+  }
+}
